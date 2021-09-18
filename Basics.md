@@ -39,3 +39,10 @@
 
 ***
 ![](https://github.com/betwood/FEA_Node_system/blob/master/images/tutorial%20result.PNG)
+
+# troubleshooting
+* Make sure object is updated
+* With some solvers (mainly truss) there is an issue of the elements not being stable resulting in a singular matrix
+* Not creating boundary conditions can also result in a singular matrix (https://feaforall.com/what-is-a-singularity/)
+* Solving from edit mode doesn't work (needs to be fixed)
+* For Node connections blue sockets are matrix sockets and are specific so the names of the sockets need to match
